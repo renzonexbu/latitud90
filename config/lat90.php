@@ -26,8 +26,8 @@ return [
         'email' => 'info@latitud90.cl',
         'website' => 'www.latitud90.com',
         'representative' => [
-            'name' => 'Carolina Emhart García',
-            'rut' => '13.670.825-2',
+            'name' => 'Juan Cristóbal Fuentes Barañao',
+            'rut' => '10.054.560-8',
         ],
     ],
 

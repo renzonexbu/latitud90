@@ -270,9 +270,9 @@
             <p>
                 En {{ $ciudad ?? 'Santiago de Chile' }}, con fecha {{ $fecha ?? '30 de abril de 2025' }}, entre
                 {{ $prestador_nombre ?? 'Experiencias Educativas y Capacitaciones SpA' }}, sociedad del giro de su
-                denominación, Rol Único Tributario N° {{ $prestador_rut ?? '76.203.719-K' }}, representada por doña
-                {{ $representante_nombre ?? 'Carolina Emhart García' }}, cédula nacional de identidad número
-                {{ $representante_rut ?? '13.670.825-2' }}, ambos domiciliados en la ciudad de
+                denominación, Rol Único Tributario N° {{ $prestador_rut ?? '76.203.719-K' }}, representada por don
+                {{ $representante_nombre ?? 'Juan Cristóbal Fuentes Barañao' }}, cédula nacional de identidad número
+                {{ $representante_rut ?? '10.054.560-8' }}, ambos domiciliados en la ciudad de
                 {{ $domicilio_ciudad ?? 'Santiago' }} y comuna de {{ $domicilio_comuna ?? 'Providencia' }},
                 {{ $domicilio_calle ?? 'Carlos Antúnez 1941' }}, en adelante "El Prestador de servicios"; y por otra
                 parte, don/a {{ $apoderado_nombre ?? 'N/A' }}, 
