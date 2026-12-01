@@ -349,7 +349,7 @@ class DocumentTemplateController extends Controller
             return array_merge($commonData, [
                 'folio' => 'PROG-12345678',
                 'ciudad' => 'Santiago de Chile',
-                'fecha' => now()->format('d \d\e F \d\e Y'),
+                'fecha' => now()->locale('es')->translatedFormat('d \d\e F \d\e Y'),
                 'prestador_nombre' => config('lat90.company.legal_name', 'Experiencias Educativas y Capacitaciones SpA'),
                 'prestador_rut' => config('lat90.company.rut', '76.203.719-K'),
                 'representante_nombre' => config('lat90.company.representative.name', 'Juan Cristóbal Fuentes Barañao'),
@@ -376,7 +376,7 @@ class DocumentTemplateController extends Controller
             'folio' => 'PROG-12345678',
             'apoderado_nombre' => 'Juan Pérez García',
             'monto' => '500.000',
-            'fecha' => now()->format('d \d\e F, Y'),
+            'fecha' => now()->locale('es')->translatedFormat('d \d\e F, Y'),
             'alumno_nombre' => 'María Pérez López',
             'document_type' => 'cédula nacional de identidad Nro.',
             'alumno_rut' => '23.456.789-0',
